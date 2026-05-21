@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: c5b440b4c6ac3da4ea291fdbe668507e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - StaticObject: {instanceID: 0}
+  - movingSphere: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
